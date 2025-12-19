@@ -1,0 +1,4 @@
+v1
+{"path":"file:///C:/Users/acer/Desktop/ds2002/DS-2002/spark-warehouse/sakila_dlh.db/fact_payments/bronze/part-00000-2b7b5fd2-b7b2-4c7c-8a3c-434751b155d8-c000.snappy.parquet","timestamp":1766113591857,"batchId":0}
+{"path":"file:///C:/Users/acer/Desktop/ds2002/DS-2002/spark-warehouse/sakila_dlh.db/fact_payments/bronze/part-00000-050a8eb8-506c-4178-b8dd-d4515453c752-c000.snappy.parquet","timestamp":1766113593284,"batchId":0}
+{"path":"file:///C:/Users/acer/Desktop/ds2002/DS-2002/spark-warehouse/sakila_dlh.db/fact_payments/bronze/part-00000-75775ffc-d4fc-4317-bf9c-50b3b509c130-c000.snappy.parquet","timestamp":1766113594642,"batchId":0}

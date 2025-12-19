@@ -1,0 +1,2 @@
+v1
+{"path":"file:///C:/Users/acer/Desktop/ds2002/DS-2002/spark-warehouse/sakila_dlh.db/fact_payments/bronze/part-00000-2b7b5fd2-b7b2-4c7c-8a3c-434751b155d8-c000.snappy.parquet","size":4517,"isDir":false,"modificationTime":1766113591857,"blockReplication":1,"blockSize":33554432,"action":"add"}

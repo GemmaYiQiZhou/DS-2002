@@ -1,0 +1,803 @@
+[
+	{
+		"payment_id" : 111,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 1502,
+		"amount" : 3.99,
+		"payment_date" : "2005-06-15 22:03:14",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 112,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 1631,
+		"amount" : 2.99,
+		"payment_date" : "2005-06-16 08:01:02",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 113,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 2063,
+		"amount" : 4.99,
+		"payment_date" : "2005-06-17 15:56:53",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 114,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 2570,
+		"amount" : 2.99,
+		"payment_date" : "2005-06-19 04:20:13",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 115,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 3126,
+		"amount" : 4.99,
+		"payment_date" : "2005-06-20 18:38:22",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 116,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 3677,
+		"amount" : 4.99,
+		"payment_date" : "2005-07-06 09:11:58",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 117,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 4889,
+		"amount" : 2.99,
+		"payment_date" : "2005-07-08 20:04:43",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 118,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 5016,
+		"amount" : 4.99,
+		"payment_date" : "2005-07-09 01:57:57",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 119,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 5118,
+		"amount" : 5.99,
+		"payment_date" : "2005-07-09 07:13:52",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 120,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 5156,
+		"amount" : 1.99,
+		"payment_date" : "2005-07-09 08:51:42",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 121,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 5721,
+		"amount" : 0.99,
+		"payment_date" : "2005-07-10 11:09:35",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 122,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 6042,
+		"amount" : 8.99,
+		"payment_date" : "2005-07-11 03:17:04",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 123,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 6663,
+		"amount" : 3.99,
+		"payment_date" : "2005-07-12 11:27:35",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 124,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 6685,
+		"amount" : 4.99,
+		"payment_date" : "2005-07-12 12:16:28",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 125,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 7293,
+		"amount" : 0.99,
+		"payment_date" : "2005-07-27 12:37:28",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 126,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 7652,
+		"amount" : 0.99,
+		"payment_date" : "2005-07-28 01:50:29",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 127,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 7829,
+		"amount" : 3.99,
+		"payment_date" : "2005-07-28 08:43:39",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 128,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 8263,
+		"amount" : 2.99,
+		"payment_date" : "2005-07-29 01:11:23",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 129,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 8978,
+		"amount" : 1.99,
+		"payment_date" : "2005-07-30 04:14:28",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 130,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 9493,
+		"amount" : 4.99,
+		"payment_date" : "2005-07-30 23:52:30",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 131,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 9888,
+		"amount" : 3.99,
+		"payment_date" : "2005-07-31 14:00:53",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 132,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 10609,
+		"amount" : 4.99,
+		"payment_date" : "2005-08-01 14:48:45",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 133,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 10625,
+		"amount" : 0.99,
+		"payment_date" : "2005-08-01 15:27:10",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 134,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 11001,
+		"amount" : 4.99,
+		"payment_date" : "2005-08-02 04:56:45",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 135,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 11179,
+		"amount" : 4.99,
+		"payment_date" : "2005-08-02 10:50:06",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 136,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 11930,
+		"amount" : 3.99,
+		"payment_date" : "2005-08-17 16:28:53",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 137,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 12145,
+		"amount" : 9.99,
+		"payment_date" : "2005-08-18 00:10:04",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 138,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 12797,
+		"amount" : 2.99,
+		"payment_date" : "2005-08-19 00:24:08",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 139,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 13063,
+		"amount" : 1.99,
+		"payment_date" : "2005-08-19 09:45:41",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 140,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 13877,
+		"amount" : 0.99,
+		"payment_date" : "2005-08-20 15:16:18",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 141,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 14053,
+		"amount" : 6.99,
+		"payment_date" : "2005-08-20 22:13:59",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 142,
+		"customer_id" : 5,
+		"staff_id" : 1,
+		"rental_id" : 14430,
+		"amount" : 6.99,
+		"payment_date" : "2005-08-21 11:31:11",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 143,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 14494,
+		"amount" : 2.99,
+		"payment_date" : "2005-08-21 14:02:50",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 144,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 15232,
+		"amount" : 0.99,
+		"payment_date" : "2005-08-22 17:37:02",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 145,
+		"customer_id" : 5,
+		"staff_id" : 2,
+		"rental_id" : 13209,
+		"amount" : 0.99,
+		"payment_date" : "2006-02-14 15:16:03",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 146,
+		"customer_id" : 6,
+		"staff_id" : 2,
+		"rental_id" : 57,
+		"amount" : 4.99,
+		"payment_date" : "2005-05-25 08:43:32",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 147,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 577,
+		"amount" : 2.99,
+		"payment_date" : "2005-05-28 11:09:14",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 148,
+		"customer_id" : 6,
+		"staff_id" : 2,
+		"rental_id" : 916,
+		"amount" : 0.99,
+		"payment_date" : "2005-05-30 11:25:01",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 149,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 1575,
+		"amount" : 3.99,
+		"payment_date" : "2005-06-16 03:41:38",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 150,
+		"customer_id" : 6,
+		"staff_id" : 2,
+		"rental_id" : 1841,
+		"amount" : 2.99,
+		"payment_date" : "2005-06-16 23:44:13",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 151,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 1966,
+		"amount" : 0.99,
+		"payment_date" : "2005-06-17 09:19:45",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 152,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 2345,
+		"amount" : 0.99,
+		"payment_date" : "2005-06-18 12:03:23",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 153,
+		"customer_id" : 6,
+		"staff_id" : 2,
+		"rental_id" : 3983,
+		"amount" : 0.99,
+		"payment_date" : "2005-07-06 23:14:21",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 154,
+		"customer_id" : 6,
+		"staff_id" : 2,
+		"rental_id" : 4278,
+		"amount" : 2.99,
+		"payment_date" : "2005-07-07 14:53:24",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 155,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 5553,
+		"amount" : 0.99,
+		"payment_date" : "2005-07-10 03:03:35",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 156,
+		"customer_id" : 6,
+		"staff_id" : 2,
+		"rental_id" : 6211,
+		"amount" : 5.99,
+		"payment_date" : "2005-07-11 12:39:01",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 157,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 6248,
+		"amount" : 7.99,
+		"payment_date" : "2005-07-11 15:01:54",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 158,
+		"customer_id" : 6,
+		"staff_id" : 2,
+		"rental_id" : 6686,
+		"amount" : 0.99,
+		"payment_date" : "2005-07-12 12:18:38",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 159,
+		"customer_id" : 6,
+		"staff_id" : 2,
+		"rental_id" : 7099,
+		"amount" : 2.99,
+		"payment_date" : "2005-07-27 05:03:44",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 160,
+		"customer_id" : 6,
+		"staff_id" : 2,
+		"rental_id" : 7136,
+		"amount" : 2.99,
+		"payment_date" : "2005-07-27 06:38:25",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 161,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 8101,
+		"amount" : 0.99,
+		"payment_date" : "2005-07-28 18:47:23",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 162,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 10271,
+		"amount" : 2.99,
+		"payment_date" : "2005-08-01 03:13:39",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 163,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 11023,
+		"amount" : 2.99,
+		"payment_date" : "2005-08-02 05:36:38",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 164,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 11398,
+		"amount" : 3.99,
+		"payment_date" : "2005-08-02 18:55:15",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 165,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 11591,
+		"amount" : 6.99,
+		"payment_date" : "2005-08-17 02:29:41",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 166,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 11727,
+		"amount" : 0.99,
+		"payment_date" : "2005-08-17 08:12:20",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 167,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 11853,
+		"amount" : 0.99,
+		"payment_date" : "2005-08-17 13:39:32",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 168,
+		"customer_id" : 6,
+		"staff_id" : 2,
+		"rental_id" : 12254,
+		"amount" : 2.99,
+		"payment_date" : "2005-08-18 04:05:29",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 169,
+		"customer_id" : 6,
+		"staff_id" : 2,
+		"rental_id" : 13451,
+		"amount" : 6.99,
+		"payment_date" : "2005-08-20 00:18:25",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 170,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 14329,
+		"amount" : 7.99,
+		"payment_date" : "2005-08-21 08:22:56",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 171,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 14377,
+		"amount" : 4.99,
+		"payment_date" : "2005-08-21 09:49:28",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 172,
+		"customer_id" : 6,
+		"staff_id" : 1,
+		"rental_id" : 15509,
+		"amount" : 5.99,
+		"payment_date" : "2005-08-23 02:51:24",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 173,
+		"customer_id" : 6,
+		"staff_id" : 2,
+		"rental_id" : 15603,
+		"amount" : 0.99,
+		"payment_date" : "2005-08-23 06:41:32",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 174,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 46,
+		"amount" : 5.99,
+		"payment_date" : "2005-05-25 06:04:08",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 175,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 117,
+		"amount" : 0.99,
+		"payment_date" : "2005-05-25 19:30:46",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 176,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 748,
+		"amount" : 2.99,
+		"payment_date" : "2005-05-29 09:27:00",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 177,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 975,
+		"amount" : 4.99,
+		"payment_date" : "2005-05-30 21:07:15",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 178,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 1063,
+		"amount" : 5.99,
+		"payment_date" : "2005-05-31 08:44:29",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 179,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 1810,
+		"amount" : 0.99,
+		"payment_date" : "2005-06-16 21:06:00",
+		"last_update" : "2006-02-15 22:12:30"
+	},
+	{
+		"payment_id" : 180,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 2250,
+		"amount" : 2.99,
+		"payment_date" : "2005-06-18 05:03:36",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 181,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 2709,
+		"amount" : 0.99,
+		"payment_date" : "2005-06-19 14:00:26",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 182,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 2888,
+		"amount" : 4.99,
+		"payment_date" : "2005-06-20 01:50:56",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 183,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 3007,
+		"amount" : 0.99,
+		"payment_date" : "2005-06-20 10:11:53",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 184,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 3639,
+		"amount" : 5.99,
+		"payment_date" : "2005-07-06 07:09:17",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 185,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 4238,
+		"amount" : 2.99,
+		"payment_date" : "2005-07-07 13:22:20",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 186,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 4787,
+		"amount" : 5.99,
+		"payment_date" : "2005-07-08 16:16:04",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 187,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 4856,
+		"amount" : 4.99,
+		"payment_date" : "2005-07-08 18:47:38",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 188,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 5441,
+		"amount" : 8.99,
+		"payment_date" : "2005-07-09 21:52:05",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 189,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 5921,
+		"amount" : 7.99,
+		"payment_date" : "2005-07-10 21:35:12",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 190,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 6174,
+		"amount" : 1.99,
+		"payment_date" : "2005-07-11 10:36:28",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 191,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 6295,
+		"amount" : 2.99,
+		"payment_date" : "2005-07-11 17:30:58",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 192,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 6761,
+		"amount" : 3.99,
+		"payment_date" : "2005-07-12 15:17:42",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 193,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 8422,
+		"amount" : 5.99,
+		"payment_date" : "2005-07-29 07:02:55",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 194,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 9624,
+		"amount" : 7.99,
+		"payment_date" : "2005-07-31 04:30:03",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 195,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 10330,
+		"amount" : 6.99,
+		"payment_date" : "2005-08-01 04:57:04",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 196,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 10423,
+		"amount" : 5.99,
+		"payment_date" : "2005-08-01 08:19:53",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 197,
+		"customer_id" : 7,
+		"staff_id" : 1,
+		"rental_id" : 10514,
+		"amount" : 4.99,
+		"payment_date" : "2005-08-01 11:39:26",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 198,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 10644,
+		"amount" : 4.99,
+		"payment_date" : "2005-08-01 15:52:00",
+		"last_update" : "2006-02-15 22:12:31"
+	},
+	{
+		"payment_id" : 199,
+		"customer_id" : 7,
+		"staff_id" : 2,
+		"rental_id" : 10989,
+		"amount" : 3.99,
+		"payment_date" : "2005-08-02 04:40:54",
+		"last_update" : "2006-02-15 22:12:31"
+	}
+]
